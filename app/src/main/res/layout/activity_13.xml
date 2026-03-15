@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Bloc blanc - cantonada superior esquerra -->
+    <View
+        android:id="@+id/blocBlanc"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:background="#FFFFFF" />
+
+    <!-- Bloc rosa - cantonada superior dreta -->
+    <View
+        android:id="@+id/blocRosa"
+        android:layout_width="80dp"
+        android:layout_height="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:background="#E91E83" />
+
+    <!-- Bloc blau fosc - a l'esquerra del bloc rosa -->
+    <View
+        android:id="@+id/blocBlau"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_toRightOf="@id/blocBlanc"
+        android:layout_toLeftOf="@id/blocRosa"
+        android:background="#2E3192" />
+
+    <!-- Bloc gran verd/turquesa - a sota del bloc blau -->
+    <View
+        android:id="@+id/blocVerd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/blocBlau"
+        android:layout_above="@+id/blocTaronja"
+        android:background="#2DB5A0" />
+
+    <!-- Bloc taronja - part inferior esquerra -->
+    <View
+        android:id="@+id/blocTaronja"
+        android:layout_width="160dp"
+        android:layout_height="200dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:background="#F7941D" />
+
+    <!-- Bloc rosa inferior - a la dreta del taronja -->
+    <View
+        android:id="@+id/blocRosaInferior"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/blocTaronja"
+        android:layout_alignTop="@id/blocTaronja"
+        android:layout_alignBottom="@id/blocTaronja"
+        android:layout_alignParentRight="true"
+        android:background="#E91E83" />
+
+</RelativeLayout>

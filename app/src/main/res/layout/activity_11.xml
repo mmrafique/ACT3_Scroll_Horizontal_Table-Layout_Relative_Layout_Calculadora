@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Toggle per mostrar/ocultar scrollbars -->
+    <ToggleButton
+        android:id="@+id/toggleScrollbar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="Scrollbar visible"
+        android:textOff="Scrollbar oculta"
+        android:checked="true"
+        android:layout_marginBottom="16dp" />
+
+    <!-- HorizontalScrollView amb els 7 botons -->
+    <HorizontalScrollView
+        android:id="@+id/horizontalScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbarSize="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 2"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 3"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 4"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 5"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 6"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btn7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Botó 7"
+                android:layout_margin="8dp" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+</LinearLayout>
